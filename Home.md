@@ -27,7 +27,12 @@ For the runtime itself, see the
 
 ## Pages
 
-Detailed pages (per fixture group, per regression suite) will
+- [Kind-Val Runners](Kind-Val-Runners) — the standalone
+  `scripts/kind_validate_*.sh` end-to-end validators (fan-in
+  barrier, container-callback) and the `noetl` CLI surface they
+  drive.
+
+More detailed pages (per fixture group, per regression suite) will
 land as the surface grows. Start with the
 [in-repo README](https://github.com/noetl/e2e/blob/main/README.md).
 
