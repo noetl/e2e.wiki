@@ -30,9 +30,11 @@ the installed binary doesn't expose it.
 | Operation | Verb |
 |---|---|
 | Register a playbook | `noetl register playbook --file <F>` |
-| Execute (distributed) | `noetl exec <catalog-path> --runtime distributed --json` |
+| Execute (distributed) | `noetl run <catalog-path> --runtime distributed --json` |
 | Terminal status | `noetl status <ID> --json` |
 | Event log | `noetl query "SELECT … FROM noetl.event WHERE execution_id = <ID> ORDER BY event_id" --format json` |
+
+`noetl exec` is a hidden deprecated alias of `noetl run`; use `run`.
 
 Notes that bite:
 
